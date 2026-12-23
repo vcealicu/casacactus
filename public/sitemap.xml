@@ -1,27 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://www.casacactusbuenavista.com/</loc>
-    <lastmod>2026-06-03</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.casacactusbuenavista.com/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.casacactusbuenavista.com/es"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.casacactusbuenavista.com/fr"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://www.casacactusbuenavista.com/de"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.casacactusbuenavista.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.casacactusbuenavista.com/"></xhtml:link>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.casacactusbuenavista.com/es/"></xhtml:link>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.casacactusbuenavista.com/fr/"></xhtml:link>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.casacactusbuenavista.com/de/"></xhtml:link>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.casacactusbuenavista.com/"></xhtml:link>
+  </url>
+  <url>
+    <loc>https://www.casacactusbuenavista.com/es/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.casacactusbuenavista.com/"></xhtml:link>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.casacactusbuenavista.com/es/"></xhtml:link>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.casacactusbuenavista.com/fr/"></xhtml:link>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.casacactusbuenavista.com/de/"></xhtml:link>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.casacactusbuenavista.com/"></xhtml:link>
+  </url>
+  <url>
+    <loc>https://www.casacactusbuenavista.com/fr/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.casacactusbuenavista.com/"></xhtml:link>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.casacactusbuenavista.com/es/"></xhtml:link>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.casacactusbuenavista.com/fr/"></xhtml:link>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.casacactusbuenavista.com/de/"></xhtml:link>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.casacactusbuenavista.com/"></xhtml:link>
+  </url>
+  <url>
+    <loc>https://www.casacactusbuenavista.com/de/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.casacactusbuenavista.com/"></xhtml:link>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.casacactusbuenavista.com/es/"></xhtml:link>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.casacactusbuenavista.com/fr/"></xhtml:link>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.casacactusbuenavista.com/de/"></xhtml:link>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.casacactusbuenavista.com/"></xhtml:link>
+  </url>
+  <url>
+    <loc>https://www.casacactusbuenavista.com/where-to-stay-buenavista</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.casacactusbuenavista.com/where-to-stay-buenavista"></xhtml:link>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.casacactusbuenavista.com/es/donde-hospedarse-buenavista"></xhtml:link>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.casacactusbuenavista.com/where-to-stay-buenavista"></xhtml:link>
+  </url>
+  <url>
+    <loc>https://www.casacactusbuenavista.com/es/donde-hospedarse-buenavista</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.casacactusbuenavista.com/where-to-stay-buenavista"></xhtml:link>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.casacactusbuenavista.com/es/donde-hospedarse-buenavista"></xhtml:link>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.casacactusbuenavista.com/where-to-stay-buenavista"></xhtml:link>
   </url>
   <url>
     <loc>https://www.casacactusbuenavista.com/gallery</loc>
-    <lastmod>2026-06-03</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.casacactusbuenavista.com/brand</loc>
-    <lastmod>2026-06-03</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
   </url>
 </urlset>
