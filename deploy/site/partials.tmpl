@@ -1,0 +1,7 @@
+{{define "trust" -}}
+<a href="{{.Site.BookingURL}}" target="_blank" rel="noopener noreferrer">Booking.com {{.Site.BookingScore}}</a> <i>·</i> <a href="{{.Site.BookingURL}}" target="_blank" rel="noopener noreferrer">{{.Site.Award}}</a> <i>·</i> <a href="{{.Maps}}" target="_blank" rel="noopener noreferrer">Google {{.Site.GoogleScore}} ★ ({{.T "trust.reviews"}})</a>
+{{- end}}
+
+{{define "address" -}}
+{{.Site.Name}}<br>{{.Site.Street}}<br>{{.Site.Locality}}, {{.Site.Region}} {{.Site.PostalCode}}, México<br>
+{{- end}}
