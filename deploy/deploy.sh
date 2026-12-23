@@ -48,21 +48,26 @@ rsync -av --checksum --delete \
     --out-format="  [↑] %n" \
     "$SRC_DIR"/ "$DEST_DIR"/
 
-# Nginx config (if changed)
+# Nginx config (if changed). coder owns the site config and may reload nginx.
+# A reload checks the config first, so a broken one is refused and nginx keeps
+# serving the old one. The old file is then put back.
 if [ -f "$NGINX_SRC" ]; then
-    if ! cmp -s "$NGINX_SRC" "$NGINX_DEST" 2>/dev/null; then
-        echo ""
+    echo ""
+    if cmp -s "$NGINX_SRC" "$NGINX_DEST"; then
+        echo "  [—] nginx unchanged"
+    else
         echo "> NGINX CONFIG..."
-        sudo cp "$NGINX_SRC" "$NGINX_DEST"
-        if sudo nginx -t 2>&1 | grep -q "successful"; then
-            sudo systemctl reload nginx
+        NGINX_OLD="$(mktemp)"
+        trap 'rm -f "$NGINX_OLD"' EXIT
+        cp "$NGINX_DEST" "$NGINX_OLD"
+        cp "$NGINX_SRC" "$NGINX_DEST"
+        if systemctl --no-ask-password reload nginx; then
             echo "  [⚡] nginx deployed & reloaded"
         else
-            echo "  [✗] nginx config invalid — not reloaded"
+            cp "$NGINX_OLD" "$NGINX_DEST"
+            echo "  [✗] nginx reload failed, previous config restored" >&2
+            exit 1
         fi
-    else
-        echo ""
-        echo "  [—] nginx unchanged"
     fi
 fi
 
